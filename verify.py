@@ -14,7 +14,7 @@ def digest(handle):
     return sha.hexdigest()
 
 if __name__=='__main__':
-    args=argparse.ArgumentParser(description='一亿进度简中条件版发行文件离线校验')
+    args=argparse.ArgumentParser(description='一亿进度简中汉化版发行文件离线校验')
     args.add_argument('jar',type=Path)
     path=args.parse_args().jar
     with path.open('rb') as file: version=RELEASES.get(digest(file))

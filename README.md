@@ -1,5 +1,5 @@
 <!-- 制作：ChatGPT（Codex）｜任务：一亿进度社区简体中文发行说明 -->
-# 一亿进度 · 简体中文条件版
+# 一亿进度 · 简体中文汉化版
 
 Minecraft Java 26.4.1 的非官方中文移植，基于 [KentBrought 的 100 Million Advancements](https://github.com/KentBrought/100-million-advancements)。感谢原作者的创意与实现。这里单独发布中文模组，未获官方背书。
 
