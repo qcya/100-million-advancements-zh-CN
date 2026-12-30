@@ -3,7 +3,13 @@
 
 Minecraft Java 26.4.1 的非官方中文移植，基于 [KentBrought 的 100 Million Advancements](https://github.com/KentBrought/100-million-advancements)。感谢原作者的创意与实现。这里单独发布中文模组，未获官方背书。
 
-**[下载简中模组 JAR](https://github.com/qcya/100-million-advancements-zh-CN/releases/download/zh-CN-1.0.0/100M-26.4.1-zhCN-1.0.0.jar)**　·　[版本说明及校验文件](https://github.com/qcya/100-million-advancements-zh-CN/releases/tag/zh-CN-1.0.0)　·　[原版发布页](https://github.com/KentBrought/100-million-advancements/releases/tag/v1.21.0-preview.13)
+**[下载简中模组 JAR](https://github.com/qcya/100-million-advancements-zh-CN/releases/download/zh-CN-1.0.1/100M-26.4.1-zhCN-1.0.1.jar)**　·　[版本说明及校验文件](https://github.com/qcya/100-million-advancements-zh-CN/releases/tag/zh-CN-1.0.1)　·　[原版发布页](https://github.com/KentBrought/100-million-advancements/releases/tag/v1.21.0-preview.13)
+
+## 1.0.1 更新
+
+- 优化 1,107 条配方进度的名称及描述，区分合成、切石、熔炉、高炉、烟熏和锻造。
+- 修复组合搜索漏项、误匹配与筛选串类的问题；支持 `主手:钻石 副手:石头`、`脚下:石头 正东:工作台 副手:钻石`，以及全角符号和带千位分隔符的编号。
+- 保留原有条件、编号、排序及存档映射。关闭游戏后替换旧 JAR 即可；已有世界建议先备份。旧版仍可从 [1.0.0 发布页](https://github.com/qcya/100-million-advancements-zh-CN/releases/tag/zh-CN-1.0.0) 下载。
 
 ## 安装
 
@@ -20,7 +26,7 @@ Minecraft Java 26.4.1 的非官方中文移植，基于 [KentBrought 的 100 Mil
 
 ## 校验和来源
 
-中文发行版 1.0.0 对应上游 `v1.21.0-preview.13`，游戏内的模组版本号沿用上游。文件大小 160,535,771 字节。可运行 `python verify.py 100M-26.4.1-zhCN-1.0.0.jar` 检查文件、内置规则和索引。仅依赖 Python 3.10 以上标准库。
+中文发行版 1.0.1 对应上游 `v1.21.0-preview.13`，游戏内的模组版本号沿用上游。文件大小 160,535,862 字节。可运行 `python verify.py 100M-26.4.1-zhCN-1.0.1.jar` 检查文件、内置规则和索引。仅依赖 Python 3.10 以上标准库。
 
 - 模组原作与代码版权归 KentBrought，参见 [LICENSE](LICENSE) 和 [NOTICE.txt](NOTICE.txt)。原作美术、标识及品牌不在 MIT 授权内。未包含作者的演示片、宣传图或游戏本体。
 - 本仓库仅提供非官方简中发行文件、说明和校验脚本。技术问题请先排除其他模组干扰，汉化反馈请留在本仓库。
